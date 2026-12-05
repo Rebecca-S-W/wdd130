@@ -229,7 +229,7 @@ article {
 
 .radiogroup {
     display: flex;
-    grid-tempate-columns: auto 1fr;
+    flex-wrap: wrap;
     align-items: center;
     gap: 8px 10PX;
 }

@@ -352,9 +352,13 @@ h1 {
     padding: 1px;
     border-radius: 6px;
     text-decoration: none;
+    align-items: center;
 }
 
-.cta-box p {}
+.cta-box p {
+    background-color: var(--secondary-color);
+    color: var(--accent1-color);
+}
 
 .newsletter h2 {
     text-align: center;
@@ -363,9 +367,21 @@ h1 {
 
 .newsletter form {}
 
-.newsletter input {}
+.newsletter input {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
 
-.newsletter button:hover {}
+.newsletter button {
+    background-color: var(--primary-color);
+    color: var(--accent2-color)
+}
+
+.newsletter button:hover {
+    color: var(--accent1-color);
+}
 
 .home-grid {
     display: grid;

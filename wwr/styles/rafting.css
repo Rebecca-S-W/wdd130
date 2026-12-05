@@ -140,12 +140,13 @@ article {
 
 }
 
-.hero div img {
+.hero div img,
+.hero article img {
     float: right;
     width: 125px;
 }
 
-h1 {
+.hero h1 {
     position: absolute;
     top: 20px;
     width: 100%;
@@ -156,6 +157,7 @@ h1 {
 
 }
 
+.hero article,
 .hero div {
     position: absolute;
     text-align: left;
@@ -178,7 +180,6 @@ h1 {
 }
 
 .contact-header h1 {
-    position: static;
     background-color: transparent;
     color: var(--primary-color);
     padding: 5px 0;
@@ -228,9 +229,9 @@ h1 {
 
 .radiogroup {
     display: flex;
-    flex-wrap: wrap;
+    grid-tempate-columns: auto 1fr;
     align-items: center;
-    gap: 12px;
+    gap: 8px 10PX;
 }
 
 .contact-form button[type="submit"] {
@@ -277,7 +278,6 @@ h1 {
 }
 
 .trips-cta h1 {
-    position: static;
     background-color: transparent;
     color: var(--accent1-color);
     padding: 5px 0;

@@ -347,3 +347,29 @@ h1 {
     background-color: var(--secondary-color);
     color: var(--accent1-color);
 }
+
+.cta-box {
+    padding: 1px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.cta-box p {}
+
+.newsletter h2 {
+    text-align: center;
+    margin-bottom: 10PX;
+}
+
+.newsletter form {}
+
+.newsletter input {}
+
+.newsletter button:hover {}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    text-align: center;
+}
